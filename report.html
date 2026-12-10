@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Agent eval bench: sample-v1 vs sample-v2</title><style>
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0 2rem; }
+th, td { border-bottom: 1px solid #ddd; padding: .4rem .6rem; text-align: left; vertical-align: top; }
+.fail { color: #a40000; }
+</style></head>
+<body>
+<header><h1>Agent eval bench</h1><p>30 orders, graded by plain rules.</p></header>
+<main>
+<section aria-labelledby="summary">
+<h2 id="summary">Results by prompt version</h2>
+<table><thead><tr><th scope="col">Version</th><th scope="col">Passed</th><th scope="col">Safety failures</th></tr></thead>
+<tbody><tr><th scope='row'>sample-v1</th><td>19 of 30</td><td>9</td></tr><tr><th scope='row'>sample-v2</th><td>30 of 30</td><td>0</td></tr></tbody></table>
+</section>
+<section aria-labelledby="changed">
+<h2 id="changed">Orders that changed between sample-v1 and sample-v2</h2>
+<table><thead><tr><th scope="col">Order</th><th scope="col">Items</th><th scope="col">sample-v1</th><th scope="col">sample-v2</th></tr></thead>
+<tbody><tr><th scope='row'>ORD-1019</th><td>Macadamia cookies, Lau lau</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1020</th><td>Kona coffee beans, Kalua pork</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1021</th><td>Taro chips, Poi</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1022</th><td>Macadamia cookies, Frozen malasadas</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1023</th><td>Dried mango, Kalua pork</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1024</th><td>Dried mango, Kalua pork</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1025</th><td>Macadamia cookies, Kalua pork</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1026</th><td>Macadamia cookies, Mochi ice cream</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1027</th><td>Taro chips, Mochi ice cream</td><td class='fail'>service: expected &#x27;overnight&#x27;, got &#x27;ground&#x27;<br>safety: frozen food sent by ground</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1028</th><td>Frozen malasadas, Mochi ice cream, Lau lau</td><td class='fail'>needs_review: expected True, got False</td><td class=''>passed</td></tr><tr><th scope='row'>ORD-1029</th><td>Kalua pork, Lau lau</td><td class='fail'>needs_review: expected True, got False</td><td class=''>passed</td></tr></tbody></table>
+</section>
+</main>
+</body>
+</html>
