@@ -60,3 +60,7 @@ python3 -m unittest tests/test_bench.py
 The bench answers one question well: did this change make the agent better or worse? Next I would compare models at the
 same instructions, track the cost of each run and grow the cases from real mistakes, since every mistake a customer finds
 should become a case the bench checks forever.
+
+## License
+
+MIT. Use it, change it and build on it, and keep my name on the copy you start from.
