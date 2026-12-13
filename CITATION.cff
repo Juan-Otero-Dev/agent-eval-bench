@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Agent eval bench"
+abstract: "Test an AI agent the way you test code: 30 invented orders, plain-rule grading and a report that shows which changes made it better or worse."
+authors:
+  - family-names: Otero
+    given-names: Juan
+    orcid: "https://orcid.org/0009-0006-9361-2496"
+license: MIT
+repository-code: "https://github.com/Juan-Otero-Dev/agent-eval-bench"

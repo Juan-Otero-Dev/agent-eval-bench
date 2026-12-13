@@ -61,6 +61,11 @@ The bench answers one question well: did this change make the agent better or wo
 same instructions, track the cost of each run and grow the cases from real mistakes, since every mistake a customer finds
 should become a case the bench checks forever.
 
+## Author
+
+Built by Juan Otero, MadaStack. ORCID [0009-0006-9361-2496](https://orcid.org/0009-0006-9361-2496).
+To cite it, use the "Cite this repository" button on GitHub.
+
 ## License
 
 MIT. Use it, change it and build on it, and keep my name on the copy you start from.
