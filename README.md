@@ -1,5 +1,7 @@
 # Agent eval bench
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139216.svg)](https://doi.org/10.5281/zenodo.25139216)
+
 An AI agent that works in a demo can still ship frozen food by ground truck on a Tuesday, and nobody finds out until a
 customer opens a box of warm pork. This bench is how I make sure that never happens. It runs the same 30 orders through
 an order-sorting agent every time I change its instructions, grades every answer with plain rules and shows me exactly
